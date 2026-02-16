@@ -1,0 +1,183 @@
+.root {
+    -fx-background-color: #E5D9C6;
+    -fx-font-family: "Staatliches", "Segoe UI", "Arial";
+    -fx-font-size: 14px;
+    -fx-text-fill: #424E2B;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #424E2B;
+}
+
+.panel {
+    -fx-border-color: #c7c7c7;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 8;
+    -fx-background-color: #ffffff;
+}
+
+.panel-title {
+    -fx-font-weight: bold;
+    -fx-text-fill: #424E2B;
+}
+
+.panel-label {
+    -fx-text-fill: #424E2B;
+}
+
+.button {
+    -fx-background-radius: 6;
+    -fx-text-fill: #424E2B;
+}
+
+.button:hover {
+    -fx-background-color: #dadada;
+}
+
+.text-area {
+    -fx-font-family: "Staatliches", "Consolas";
+    -fx-font-size: 15px;
+    -fx-text-fill: #424E2B;
+}
+
+.menu-bar {
+    -fx-background-color: #e6e6e6;
+}
+
+.menu-bar .label {
+    -fx-text-fill: #424E2B;
+}
+
+.tool-bar {
+    -fx-background-color: #f0f0f0;
+    -fx-padding: 6;
+}
+
+.simplex-table {
+    -fx-font-family: "Staatliches", "Consolas", "Courier New", monospace;
+    -fx-font-size: 13px;
+    -fx-text-fill: #424E2B;
+}
+
+.label {
+    -fx-text-fill: #424E2B;
+}
+
+.combo-box {
+    -fx-text-fill: #424E2B;
+}
+
+.combo-box .list-cell {
+    -fx-text-fill: #424E2B;
+}
+
+.combo-box .list-view {
+    -fx-text-fill: #424E2B;
+}
+
+.text-area .content {
+    -fx-background-color: #ffffff;
+}
+
+.menu-item .label {
+    -fx-text-fill: #424E2B;
+}
+
+.check-box .box {
+    -fx-background-color: #ffffff;
+}
+
+.check-box .label {
+    -fx-text-fill: #424E2B;
+}
+
+.radio-button .radio {
+    -fx-background-color: #ffffff;
+}
+
+.radio-button .label {
+    -fx-text-fill: #424E2B;
+}
+
+.solve-button {
+    -fx-background-color: #424E2B;
+    -fx-text-fill: #e5cfac;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+}
+
+.solve-button:hover {
+    -fx-background-color: #5a6b3a;
+}
+
+.solve-button-square {
+    -fx-background-color: #424E2B;
+    -fx-text-fill: #e5cfac;
+    -fx-font-weight: bold;
+    -fx-font-size: 18px;
+    -fx-background-radius: 6;
+}
+
+.spinner {
+    -fx-text-fill: #424E2B;
+}
+
+.spinner .text-field {
+    -fx-text-fill: #424E2B;
+}
+
+.dialog-pane {
+    -fx-background-color: #E5D9C6;
+}
+
+.dialog-pane .label {
+    -fx-text-fill: #424E2B;
+}
+
+.dialog-pane .button {
+    -fx-text-fill: #424E2B;
+}
+
+.status-bar {
+    -fx-background-color: #E5D9C6;
+}
+
+.status-bar .label {
+    -fx-text-fill: #424E2B;
+}
+
+.dialog-content {
+    -fx-background-color: #E5D9C6;
+}
+
+.dialog-grid {
+    -fx-background-color: #E5D9C6;
+}
+
+.dialog-label {
+    -fx-text-fill: #424E2B;
+}
+
+.dialog-title {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: #424E2B;
+}
+
+.dialog-button {
+    -fx-text-fill: #424E2B;
+    -fx-background-color: #ffffff;
+    -fx-background-radius: 6;
+}
+
+.dialog-button:hover {
+    -fx-background-color: #e5c795;
+}
+
+.input-table {
+    -fx-font-family: "Staatliches", "Consolas", "Courier New", monospace;
+    -fx-font-size: 13px;
+}

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.laba_optimization_methods.ui.BasisSelectionDialogController"
+      spacing="15"
+      prefWidth="600"
+      prefHeight="300"
+      styleClass="dialog-content">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Выберите базисные переменные:" styleClass="dialog-title"/>
+
+    <Label text="Нажмите на переменную, чтобы добавить её в базис. Для того чтобы убрать переменную из базиса, повторно нажмите на неё"
+           styleClass="dialog-label" 
+           wrapText="true"/>
+
+    <!-- Область для кнопок переменных -->
+    <ScrollPane fitToWidth="true" prefViewportHeight="300" VBox.vgrow="ALWAYS">
+        <FlowPane fx:id="variablesFlowPane" 
+                  hgap="10" 
+                  vgap="10" 
+                  alignment="CENTER"
+                  styleClass="variables-container"/>
+    </ScrollPane>
+
+    <!-- Кнопка продолжить -->
+    <HBox alignment="CENTER" spacing="10">
+        <Button text="Продолжить" fx:id="continueButton" styleClass="dialog-button" prefWidth="150"/>
+    </HBox>
+</VBox>
+

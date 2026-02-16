@@ -1,0 +1,7 @@
+{
+  "targetFunction": [-1, -4, -1],
+  "type": "MINIMIZE",
+  "matrixConstraints": [[1, -1, 1, 3],
+                        [2, -5, -1, 0]]
+
+}
