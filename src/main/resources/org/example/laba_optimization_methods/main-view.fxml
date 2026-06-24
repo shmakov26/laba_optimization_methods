@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.SplitPane?>
+<?import org.controlsfx.control.StatusBar?>
+<?import javafx.collections.FXCollections?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="org.example.laba_optimization_methods.ui.MainWindowController">
+
+    <!-- Верх: меню + тулбар -->
+    <top>
+        <VBox spacing="0">
+            <MenuBar fx:id="menuBar">
+                <menus>
+                    <Menu text="Файл">
+                        <items>
+                            <MenuItem text="Новая задача" fx:id="newItem"/>
+                            <MenuItem text="Загрузить пример" fx:id="exampleItem"/>
+                            <MenuItem text="Сохранить задачу" fx:id="saveItem"/>
+                            <SeparatorMenuItem/>
+                            <MenuItem text="Выход" fx:id="exitItem"/>
+                        </items>
+                    </Menu>
+
+                    <Menu text="Помощь">
+                        <items>
+                            <MenuItem text="Справка" fx:id="helpItem"/>
+                            <MenuItem text="О программе" fx:id="aboutItem"/>
+                        </items>
+                    </Menu>
+                </menus>
+            </MenuBar>
+
+            <ToolBar fx:id="toolBar">
+                <items>
+                    <Button text="Новая задача" fx:id="newProblemButton"/>
+                    <Button text="Загрузить" fx:id="loadProblemButton"/>
+                    <Button text="Сохранить" fx:id="saveProblemButton"/>
+                    <Separator orientation="VERTICAL"/>
+                    <Button text="Симплекс-метод" fx:id="solveSimplexButton"/>
+                    <Button text="Графический метод" fx:id="solveGraphicalButton"/>
+                    <Separator orientation="VERTICAL"/>
+                    <Button text="← Назад" fx:id="stepBackwardButton"/>
+                    <Button text="Вперед →" fx:id="stepForwardButton"/>
+                    <Button text="Сброс" fx:id="resetButton"/>
+                </items>
+            </ToolBar>
+        </VBox>
+    </top>
+
+    <!-- Центр: рабочая область -->
+    <center>
+        <SplitPane dividerPositions="0.5">
+            <items>
+
+                <!-- Левая панель -->
+                <VBox spacing="10">
+                    <padding>
+                        <Insets top="10" right="10" bottom="10" left="10"/>
+                    </padding>
+                    <Label text="Задача:" styleClass="section-title"/>
+
+                    <TextArea fx:id="problemDisplayArea"
+                              editable="false"
+                              wrapText="true"
+                              prefHeight="300"/>
+
+                    <VBox spacing="6" styleClass="panel">
+                        <HBox alignment="CENTER" maxWidth="Infinity">
+                            <Label text="Настройки" styleClass="panel-title"/>
+                        </HBox>
+
+                        <Label text="Метод решения:" styleClass="panel-label"/>
+                        <ComboBox fx:id="methodComboBox" prefWidth="200"/>
+
+                        <Label text="Вид дробей:" styleClass="panel-label"/>
+                        <ComboBox fx:id="fractionTypeComboBox" prefWidth="200"/>
+
+                        <Label text="Режим решения:" styleClass="panel-label"/>
+                        <ComboBox fx:id="modeComboBox" prefWidth="200"/>
+
+                        <Label text="Тип оптимизации:" styleClass="panel-label"/>
+                        <ComboBox fx:id="optimizationTypeComboBox" prefWidth="200"/>
+
+                        <Button text="▶ Решить" fx:id="solveButton" prefWidth="200" styleClass="solve-button"/>
+                    </VBox>
+
+                </VBox>
+
+                <!-- Правая панель -->
+                <VBox spacing="10">
+                    <padding>
+                        <Insets top="10" right="10" bottom="10" left="10"/>
+                    </padding>
+                    <Label text="Решение:" styleClass="section-title"/>
+
+                    <VBox spacing="5" VBox.vgrow="ALWAYS">
+                        <Label fx:id="stepDescriptionLabel" text="" styleClass="panel-title"/>
+                        <ScrollPane fitToWidth="true" fitToHeight="true" VBox.vgrow="ALWAYS">
+                            <GridPane fx:id="simplexTableGrid" gridLinesVisible="true" styleClass="simplex-table">
+                            </GridPane>
+                        </ScrollPane>
+                        <Label fx:id="objectiveValueLabel" text="" styleClass="panel-title"/>
+                    </VBox>
+                </VBox>
+
+            </items>
+        </SplitPane>
+    </center>
+
+    <!-- Низ: статус -->
+    <bottom>
+        <StatusBar fx:id="statusBar" text="Готов к работе"/>
+    </bottom>
+
+</BorderPane>
